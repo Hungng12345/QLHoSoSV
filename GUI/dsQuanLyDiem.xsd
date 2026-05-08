@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsQuanLyDiem" targetNamespace="http://tempuri.org/dsQuanLyDiem.xsd" xmlns:mstns="http://tempuri.org/dsQuanLyDiem.xsd" xmlns="http://tempuri.org/dsQuanLyDiem.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsQuanLyDiem" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="dsQuanLyDiem" msprop:Generator_DataSetName="dsQuanLyDiem">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="dtBangDiem" msprop:Generator_RowEvHandlerName="dtBangDiemRowChangeEventHandler" msprop:Generator_RowDeletedName="dtBangDiemRowDeleted" msprop:Generator_RowDeletingName="dtBangDiemRowDeleting" msprop:Generator_RowEvArgName="dtBangDiemRowChangeEvent" msprop:Generator_TablePropName="dtBangDiem" msprop:Generator_RowChangedName="dtBangDiemRowChanged" msprop:Generator_RowChangingName="dtBangDiemRowChanging" msprop:Generator_TableClassName="dtBangDiemDataTable" msprop:Generator_RowClassName="dtBangDiemRow" msprop:Generator_TableVarName="tabledtBangDiem" msprop:Generator_UserTableName="dtBangDiem">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaSV" msprop:Generator_ColumnPropNameInRow="MaSV" msprop:Generator_ColumnPropNameInTable="MaSVColumn" msprop:Generator_ColumnVarNameInTable="columnMaSV" msprop:Generator_UserColumnName="MaSV" type="xs:string" minOccurs="0" />
+              <xs:element name="TenSV" msprop:Generator_ColumnPropNameInRow="TenSV" msprop:Generator_ColumnPropNameInTable="TenSVColumn" msprop:Generator_ColumnVarNameInTable="columnTenSV" msprop:Generator_UserColumnName="TenSV" type="xs:string" minOccurs="0" />
+              <xs:element name="TenMon" msprop:Generator_ColumnPropNameInRow="TenMon" msprop:Generator_ColumnPropNameInTable="TenMonColumn" msprop:Generator_ColumnVarNameInTable="columnTenMon" msprop:Generator_UserColumnName="TenMon" type="xs:string" minOccurs="0" />
+              <xs:element name="DiemGK" msprop:Generator_ColumnPropNameInRow="DiemGK" msprop:Generator_ColumnPropNameInTable="DiemGKColumn" msprop:Generator_ColumnVarNameInTable="columnDiemGK" msprop:Generator_UserColumnName="DiemGK" type="xs:string" minOccurs="0" />
+              <xs:element name="DiemCK" msprop:Generator_ColumnPropNameInRow="DiemCK" msprop:Generator_ColumnPropNameInTable="DiemCKColumn" msprop:Generator_ColumnVarNameInTable="columnDiemCK" msprop:Generator_UserColumnName="DiemCK" type="xs:string" minOccurs="0" />
+              <xs:element name="DiemTongKet" msprop:Generator_ColumnPropNameInRow="DiemTongKet" msprop:Generator_ColumnPropNameInTable="DiemTongKetColumn" msprop:Generator_ColumnVarNameInTable="columnDiemTongKet" msprop:Generator_UserColumnName="DiemTongKet" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
